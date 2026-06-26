@@ -1,0 +1,24 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit secrets (config.toml should be tracked)
+.streamlit/secrets.toml
+
+# Machine Learning
+catboost_info/
+
+# Temporary and local OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
